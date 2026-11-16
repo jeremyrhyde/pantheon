@@ -24,7 +24,7 @@ Pantheon never imports module code. It talks to modules only over HTTP.
  main Pi kiosk  ─┼─▶ main Pi :8000 Caddy ┼─ /apollo/  → Apollo :8001
                  │                       ├─ /hermes/  → Hermes :8002
                  │                       ├─ /hestia/  → Hestia :8003
-                 │                       └─ /pluto/   → Pluto  :8004 (disabled: 503)
+                 │                       └─ /pluto/   → Pluto  :8004
 ```
 
 - **Routing.** The gateway strips the prefix: `/hestia/api/devices/` reaches
@@ -80,7 +80,7 @@ matched by IP — give edge Pis a DHCP reservation.
 | [Apollo](https://github.com/jeremyrhyde/apollo) | Workouts and self-care routine | 8001 | `http://<host>:8001/` | `/apollo/` | available |
 | [Hermes](https://github.com/jeremyrhyde/hermes) | Personal news feed, summarized and scored | 8002 | `http://<host>:8002/` | `/hermes/` | available |
 | [Hestia](https://github.com/jeremyrhyde/hestia) | Home automation: devices, scenes, schedules | 8003 | `http://<host>:8003/` | `/hestia/` | available |
-| [Pluto](https://github.com/jeremyrhyde/pluto) (private) | Team of workers analysing financial markets | 8004 | — | `/pluto/` | web server pending (`enabled: false`) |
+| [Pluto](https://github.com/jeremyrhyde/pluto) (private) | Stock data and analysis dashboard | 8004 | `http://<host>:8004/` | `/pluto/` | available |
 
 Each is a git submodule under `modules/`, tracking its `main` branch. Pluto
 is private, and `.gitmodules` uses SSH URLs, so cloning the submodules needs

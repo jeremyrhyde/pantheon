@@ -24,4 +24,4 @@ modules:
     title: Pluto
     port: 8004
     icon: modules/pluto/web/icon-512.png
-    enabled: false   # no web server yet
+    enabled: true

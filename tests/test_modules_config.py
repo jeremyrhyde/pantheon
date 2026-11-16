@@ -30,9 +30,9 @@ def test_example_file_loads():
     config = load_modules_config(EXAMPLE, settings=Settings(_env_file=None))
     assert [(m.name, m.port, m.enabled) for m in config.modules] == [
         ("apollo", 8001, True), ("hermes", 8002, True),
-        ("hestia", 8003, True), ("pluto", 8004, False),
+        ("hestia", 8003, True), ("pluto", 8004, True),
     ]
-    assert [m.name for m in config.enabled] == ["apollo", "hermes", "hestia"]
+    assert [m.name for m in config.enabled] == ["apollo", "hermes", "hestia", "pluto"]
     assert config.modules[0].path == "apollo/"
     assert config.modules[0].unit == "apollo.service"
 

@@ -5,8 +5,7 @@
 Pantheon fronts four modules through a Caddy gateway (`:8000/<module>/`),
 groups their units under `pantheon.target`, and shows a starfield home
 screen and a HUD status screen (`/status/`) fed by in-memory collectors
-(`services/`), edge heartbeats and optional module `/api/status`. Pluto's web
-server is pending (registered, `enabled: false`).
+(`services/`), edge heartbeats and optional module `/api/status`.
 
 ## Modules
 
